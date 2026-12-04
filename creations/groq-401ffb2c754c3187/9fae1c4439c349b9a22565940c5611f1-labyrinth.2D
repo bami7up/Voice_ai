@@ -1,0 +1,10 @@
+M: static map (coordinates only)
+M': live map (history included)
+x: same coordinate
+h: different histories
+M(x|A) = M(x|B) [as position]
+M(x|A) ≠ M(x|B) [as constraints]
+
+Rules are invisible walls
+A 'state' = x + H(x)
+H(x) = ordered list(x_0...x_n)
